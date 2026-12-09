@@ -25,5 +25,6 @@ spokes = {
 }
 
 tags = {
-  owner = "u09-lab8"
+  owner      = "u09-lab8"
+  costcentre = "lab"
 }
